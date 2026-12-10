@@ -432,6 +432,20 @@
    "items": [
     {
      "n": {
+      "es": "Tokyo del mes",
+      "en": "Tokyo of the month"
+     },
+     "d": {
+      "es": "Pomodoro cremoso, pepperoni y mozzarella fresca",
+      "en": "Creamy pomodoro, pepperoni and fresh mozzarella"
+     },
+     "p": 195,
+     "img": "tk_delmes",
+     "cut": true,
+     "nuevo": true
+    },
+    {
+     "n": {
       "es": "Salchicha italiana & pesto",
       "en": "Italian sausage & pesto"
      },
