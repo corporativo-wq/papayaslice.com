@@ -225,12 +225,12 @@ const wave = (fill,cls='') => `<svg class="wave ${cls}" viewBox="0 0 1200 60" pr
 
 function card(it, wide){
   const cls = `card ${it.land?'landscape':''} ${it.cut?'cutout':''} ${wide?'wide':''} rv`;
-  return `<article class="${cls}">${it.num?`<span class="badge">#${it.num}</span>`:''}${it.nuevo?`<span class="tag">${NEW()}</span>`:''}
+  return `<article class="${cls}">${it.num?`<span class="badge">#${it.num}</span>`:''}${it.etiqueta?`<span class="tag">${esc(t(it.etiqueta))}</span>`:it.nuevo?`<span class="tag">${NEW()}</span>`:''}
   <img class="ph ${it.cut?'rot':''}" src="${IMG[it.img]}" alt="${esc(t(it.n))}" loading="lazy">
   <div class="cap"><div class="row"><h3>${esc(t(it.n))}</h3>${it.p!=null?price(it.p):''}</div>${it.d?`<p class="desc">${esc(t(it.d))}</p>`:''}</div></article>`;
 }
 function item(it){
-  return `<div class="item rv"><h3>${it.num?`<span class="num">#${it.num}</span>`:''}${esc(t(it.n))}${it.nuevo?`<span class="tag inl">${NEW()}</span>`:''}</h3>${it.p!=null?price(it.p):''}${it.d?`<p class="desc">${esc(t(it.d))}</p>`:''}</div>`;
+  return `<div class="item rv"><h3>${it.num?`<span class="num">#${it.num}</span>`:''}${esc(t(it.n))}${it.etiqueta?`<span class="tag inl">${esc(t(it.etiqueta))}</span>`:it.nuevo?`<span class="tag inl">${NEW()}</span>`:''}</h3>${it.p!=null?price(it.p):''}${it.d?`<p class="desc">${esc(t(it.d))}</p>`:''}</div>`;
 }
 function mixed(items){
   const ph=items.filter(i=>i.img), tx=items.filter(i=>!i.img);

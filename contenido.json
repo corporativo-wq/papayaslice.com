@@ -432,17 +432,20 @@
    "items": [
     {
      "n": {
-      "es": "Tokyo del mes",
-      "en": "Tokyo of the month"
+      "es": "Tokyo Pepperoni Cremoso",
+      "en": "Tokyo Creamy Pepperoni"
      },
      "d": {
-      "es": "Pomodoro cremoso, pepperoni y mozzarella fresca",
-      "en": "Creamy pomodoro, pepperoni and fresh mozzarella"
+      "es": "Salsa de pomodoro cremoso, pepperoni y burrata horneada",
+      "en": "Creamy pomodoro sauce, pepperoni and baked burrata"
      },
      "p": 195,
      "img": "tk_delmes",
      "cut": true,
-     "nuevo": true
+     "etiqueta": {
+      "es": "Del mes",
+      "en": "Of the month"
+     }
     },
     {
      "n": {
